@@ -6,10 +6,10 @@
 Summary:	Programs for accessing MS-DOS disks without mounting the disks
 Name:		mtools
 Version:	4.0.50
-Release:	1
+Release:	2
 License:	GPLv3+
 Group:		File tools
-Url:		https://mtools.linux.lu
+Url:		https://www.gnu.org/software/mtools/intro.html
 Source0:	http://mtools.linux.lu/%{name}-%{version}.tar.bz2
 Patch0:		mtools-4.0.10-linux.patch
 BuildSystem:	autotools
